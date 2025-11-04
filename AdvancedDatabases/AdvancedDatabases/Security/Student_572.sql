@@ -1,0 +1,3 @@
+﻿CREATE SCHEMA [Student_572]
+    AUTHORIZATION [dbo];
+
